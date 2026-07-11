@@ -1,0 +1,5 @@
+rulebook.md
+node_modules/
+.env
+.next/
+dist/
